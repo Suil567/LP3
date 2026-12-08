@@ -1,0 +1,25 @@
+CONFIGURADOR Y COTIZADOR DE PCs  -  Proyecto final (Java Swing, MVC + Observer, Strategy, Command)
+
+CÓMO IMPORTARLO EN ECLIPSE
+1) File > Import > General > Existing Projects into Workspace > Next
+2) Marca "Select archive file" > Browse > elige este .zip > Finish
+   (el proyecto se llama ProyectoPC_Final; no choca con el ProyectoPC anterior)
+3) Para ejecutar: abre src/app/Main.java > clic derecho > Run As > Java Application
+   (src/app/Prueba.java es una prueba por consola del modelo, sin ventanas)
+
+PAQUETES
+  modelo         datos y reglas del negocio (sin Swing)
+  observer       patrón Observer  (Observador, Sujeto)
+  estrategia     patrón Strategy  (SinDescuento, DescuentoEstudiante, DescuentoPorVolumen, OtrosDescuentos)
+  comando        patrón Command   (Comando, Agregar/Quitar, HistorialComandos)
+  excepciones    DatoInvalidoException
+  persistencia   guardar/cargar en archivo de texto
+  controlador    ControladorPC (une la vista con el modelo) y EscuchaTarea
+  vista          ventanas Swing (sin reglas de negocio)
+  app            Main (arranque) y Prueba (consola)
+
+DATOS DE EJEMPLO: al abrir el programa hay 11 componentes, 2 usuarios y una configuración
+de ejemplo (precios inventados). Se pueden cambiar o guardar/cargar desde el menú Archivo.
+
+ATAJOS: Ctrl+S guardar, Ctrl+O cargar, Ctrl+E exportar cotización, Ctrl+Z deshacer, Ctrl+Y rehacer,
+Ctrl+N nuevo componente, Ctrl+U registrar usuario, Ctrl+K nueva configuración, Ctrl+Q salir.
